@@ -1,4 +1,6 @@
-# MenuMeters
+<p align="center"><img src="Docs/images/icon.png" width="128" alt="MenuMeters icon"></p>
+
+<h1 align="center">MenuMeters</h1>
 
 MenuMeters is a set of CPU, memory, disk, and network meters for the macOS
 menu bar. It is based on the classic MenuMeters by Alex Harper, was kept
@@ -7,6 +9,8 @@ rewritten in Swift by gonejack. This fork adds an audit of that rewrite, the
 fixes it found, and signed automatic updates. The project's home is
 <https://menumeters-osx.github.io>; releases and issues are on
 [GitHub](https://github.com/menumeters-osx/MenuMeters).
+
+<p align="center"><img src="Docs/images/meters.png" width="620" alt="The CPU, memory, disk and network meters in the menu bar"></p>
 
 ## Requirements
 
